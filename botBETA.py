@@ -303,4 +303,4 @@ async def join(ctx):
 async def multiply(ctx, a: int, b: int):
     await ctx.send(a*b)
 
-client.run("NTMzOTg5NTI2Mjk3OTAzMTE0.XYeoqg.T3VRY4rmX-72tE2acvRwKUdujiw")
+client.run("token")
